@@ -1,0 +1,10 @@
+# website (tavidan5) local ignores
+*.bak
+*.swo
+.cache/
+.direnv/
+build/
+*.swp
+node_modules/
+dist/
+.DS_Store
